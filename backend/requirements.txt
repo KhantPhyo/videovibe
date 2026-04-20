@@ -1,0 +1,23 @@
+fastapi
+uvicorn
+sqlalchemy[asyncio]
+aiosqlite
+alembic
+python-multipart
+celery
+redis
+ffmpeg-python
+moviepy
+pydantic
+pydantic-settings
+python-jose[cryptography]
+passlib[bcrypt]
+httpx
+python-dotenv
+whisperx @ git+https://github.com/m-bain/whisperX.git
+openai
+mcp
+librosa
+numpy
+srt
+pyyaml
